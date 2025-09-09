@@ -1,0 +1,424 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C#basic\\InvoiceMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\pages\\clients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\pages\\clients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\pages\\clients\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\pages\\clients\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\models\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\models\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\invoicemvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\invoicemvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/._sqlexpress/master/True/SqlTable/dbo.clients.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\C#basic\\InvoiceMVC\\SQLQuery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\views\\invoice\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\views\\invoice\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\services\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\services\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\models\\invoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\models\\invoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\views\\invoice\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\views\\invoice\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\views\\invoice\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\views\\invoice\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\pages\\invoice\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\pages\\invoice\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Migrations\\20250908121430_FInitial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:InvoiceMVC\\Migrations\\20250908121430_FInitial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\migrations\\20250908111004_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\migrations\\20250908111004_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\migrations\\20250904064340_firstmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\migrations\\20250904064340_firstmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|c:\\c#basic\\invoicemvc\\invoicemvc\\migrations\\20250908102427_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A5817C6-DC19-4E06-A01A-D866671352B8}|InvoiceMVC\\InvoiceMVC.csproj|solutionrelative:invoicemvc\\migrations\\20250908102427_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\C#basic\\InvoiceMVC\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\C#basic\\InvoiceMVC\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\C#basic\\InvoiceMVC\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\C#basic\\InvoiceMVC\\SQLQuery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\C#basic\\InvoiceMVC\\SQLQuery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Pages\\Clients\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Pages\\Clients\\Index.cshtml.cs",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Pages\\Clients\\Index.cshtml.cs",
+              "RelativeToolTip": "InvoiceMVC\\Pages\\Clients\\Index.cshtml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwCAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T09:39:45.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Pages\\Clients\\Index.cshtml",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Pages\\Clients\\Index.cshtml",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Pages\\Clients\\Index.cshtml",
+              "RelativeToolTip": "InvoiceMVC\\Pages\\Clients\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T09:38:23.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dbo.clients [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/._sqlexpress/master/True/SqlTable/dbo.clients.sql",
+              "ToolTip": "dbo.clients [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-09T07:40:29.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SQLQuery3.sql ",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\SQLQuery3.sql",
+              "RelativeDocumentMoniker": "SQLQuery3.sql",
+              "ToolTip": "SQLQuery3.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-09T06:54:47.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "InvoiceMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T14:21:34.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Models\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Models\\Entities\\Category.cs",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Models\\Entities\\Category.cs",
+              "RelativeToolTip": "InvoiceMVC\\Models\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T14:03:48.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Services\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Services\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Services\\ApplicationDBContext.cs",
+              "RelativeToolTip": "InvoiceMVC\\Services\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAWwAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T11:27:55.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Models\\Invoice.cs",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Models\\Invoice.cs",
+              "RelativeToolTip": "InvoiceMVC\\Models\\Invoice.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:31:58.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InvoiceController.cs",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Controllers\\InvoiceController.cs",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Controllers\\InvoiceController.cs",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Controllers\\InvoiceController.cs",
+              "RelativeToolTip": "InvoiceMVC\\Controllers\\InvoiceController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAiwHwAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T08:11:38.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Views\\Invoice\\Index.cshtml",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Views\\Invoice\\Index.cshtml",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Views\\Invoice\\Index.cshtml",
+              "RelativeToolTip": "InvoiceMVC\\Views\\Invoice\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T07:07:44.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InvoiceMVC.csproj",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\InvoiceMVC.csproj",
+              "RelativeDocumentMoniker": "InvoiceMVC\\InvoiceMVC.csproj",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\InvoiceMVC.csproj*",
+              "RelativeToolTip": "InvoiceMVC\\InvoiceMVC.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T13:01:19.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InvoiceDto.cs",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Models\\InvoiceDto.cs",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Models\\InvoiceDto.cs",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Models\\InvoiceDto.cs",
+              "RelativeToolTip": "InvoiceMVC\\Models\\InvoiceDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T07:14:19.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Views\\Invoice\\Create.cshtml",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Views\\Invoice\\Create.cshtml",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Views\\Invoice\\Create.cshtml",
+              "RelativeToolTip": "InvoiceMVC\\Views\\Invoice\\Create.cshtml",
+              "ViewState": "AgIAAGoAAAAAAAAAAADgv3QAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-05T08:06:53.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250908121430_FInitial.cs",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Migrations\\20250908121430_FInitial.cs",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Migrations\\20250908121430_FInitial.cs",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Migrations\\20250908121430_FInitial.cs",
+              "RelativeToolTip": "InvoiceMVC\\Migrations\\20250908121430_FInitial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T12:14:31.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250908102427_InitialCreate.cs",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Migrations\\20250908102427_InitialCreate.cs",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Migrations\\20250908102427_InitialCreate.cs",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Migrations\\20250908102427_InitialCreate.cs",
+              "RelativeToolTip": "InvoiceMVC\\Migrations\\20250908102427_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T10:24:27.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Pages\\Invoice\\Index.cshtml",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Pages\\Invoice\\Index.cshtml",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Pages\\Invoice\\Index.cshtml",
+              "RelativeToolTip": "InvoiceMVC\\Pages\\Invoice\\Index.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwCcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T13:53:42.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Views\\Invoice\\Edit.cshtml",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Views\\Invoice\\Edit.cshtml",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Views\\Invoice\\Edit.cshtml",
+              "RelativeToolTip": "InvoiceMVC\\Views\\Invoice\\Edit.cshtml",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAkwHoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T08:12:36.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Program.cs",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Program.cs",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Program.cs",
+              "RelativeToolTip": "InvoiceMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:15:04.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250904064340_FirstMigration.cs",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Migrations\\20250904064340_FirstMigration.cs",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Migrations\\20250904064340_FirstMigration.cs",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Migrations\\20250904064340_FirstMigration.cs",
+              "RelativeToolTip": "InvoiceMVC\\Migrations\\20250904064340_FirstMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T07:48:51.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20250908111004_Initial.cs",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Migrations\\20250908111004_Initial.cs",
+              "RelativeDocumentMoniker": "InvoiceMVC\\Migrations\\20250908111004_Initial.cs",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\Migrations\\20250908111004_Initial.cs",
+              "RelativeToolTip": "InvoiceMVC\\Migrations\\20250908111004_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T11:10:05.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "InvoiceMVC\\appsettings.json",
+              "ToolTip": "C:\\C#basic\\InvoiceMVC\\InvoiceMVC\\appsettings.json",
+              "RelativeToolTip": "InvoiceMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-03T12:52:30.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\C#basic\\InvoiceMVC\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "SQLQuery1.sql",
+              "ToolTip": "SQLQuery1.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-08T10:11:41.022Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
